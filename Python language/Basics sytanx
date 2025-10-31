@@ -1,0 +1,53 @@
+str1 = "My name is Tanjil Islam Opu"
+print(str1.upper()) #all the char is upper case
+print(str1.lower()) #all the char in in lower case
+
+str2 = "  strip() This will remove white space before and after the string  "
+print(str2.strip())
+
+str3 = "rstrip() this will remove the trailing characters !!!"
+print(str3.rstrip("!"))
+
+good = "Being good is very good"
+print(good.replace("good","honest"))
+
+str4="split("")This will make the string as a list"
+print(str4.split(" "))#where space there will be split
+
+str5="capitalize() this will make the First char upper and all other will lower "
+print(str5.capitalize())
+
+str6="This is the title"
+print(str6.center(50,".")); #this method aligns the string to center
+                         #as per the parameters given by the user
+print(len(str6));  
+
+str7 = "hatti ma tim tim tara mathe pare dim"
+countstr=str7.count("tim")
+print(countstr)
+
+str8="Welcome to the console !!!"
+print(str8.endswith("!!!")) #this will return true or false
+print(str8.endswith("to",4,10))
+
+print(str8.find("to")) #if present it will return the index value of the first occurance
+                       #if not find it will return
+#index("something") this function also do the same work as find
+'''The isalnum() method returns True only if the entire string only consists of A-Z, a-z, 0-9. If any other characters
+ or punctuations are present, then it returns False.
+'''
+str9="Welcometotheconsole"
+print(str9.isalnum())
+#isalpha() here just the alphabets will present otherwise output will be false
+str10= "hello world"
+print(str10.islower())
+print(str10.isupper())
+#isprintable() this function retrun flse if ther any escape character
+#isspace() this return true if there any space or tab on the string
+#istitle() this return true if there all the string's first word in capital letter
+#str_name.title() using this function we can make a string into title formate
+str11="Python is fun"
+print(str11.startswith("Python"))
+
+#swapcase() this will convert lower char to upper and vice versa
+
